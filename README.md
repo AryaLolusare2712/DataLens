@@ -1,3 +1,7 @@
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
 # DataLens – AI Analytics Dashboard (Python)
 
 ## Project contribution
