@@ -1,7 +1,3 @@
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
 # DataLens – AI Analytics Dashboard (Python)
 
 ## Project contribution
@@ -60,3 +56,7 @@ streamlit run datalens_app.py
 
 ## Model Used
 **gemini-2.5-flash-preview-04-17** — Gemini 2.5 Flash (latest)
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
