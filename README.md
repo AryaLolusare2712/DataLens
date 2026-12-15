@@ -1,5 +1,7 @@
 # DataLens – AI Analytics Dashboard (Python)
 
+**Contributions welcome:** [Browse open issues](../../issues) · [Report a bug or suggest a feature](../../issues/new/choose). Please check for duplicates before opening an issue.
+
 ## Project contribution
 
 Combines interactive analytics and Gemini-powered interpretation so non-specialists can turn datasets into understandable insights.
