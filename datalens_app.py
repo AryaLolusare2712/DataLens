@@ -513,7 +513,10 @@ elif st.session_state.page == "Overview":
         # KPI cards
         icons = {"Revenue":"💰","Expenses":"📉","Profit":"🎯","Units":"⚡"}
         cls   = {"Revenue":"rev","Expenses":"exp","Profit":"pro","Units":"uni"}
-        col_cards = st.columns(min(len(num_cols), 4))
+        if num_cols:
+            col_cards = st.columns(min(len(num_cols), 4))
+        else:
+            st.info("No numeric columns found. The dataset profile is available below.")
         for i, col in enumerate(num_cols[:4]):
             with col_cards[i]:
                 total = df[col].sum()
